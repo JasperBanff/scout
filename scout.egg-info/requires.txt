@@ -1,0 +1,14 @@
+agno[os,slack]
+aiohttp
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+mcp
+openai
+parallel-web
+pgvector
+psycopg[binary]
+
+[dev]
+mypy
+ruff
